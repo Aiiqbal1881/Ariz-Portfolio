@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ariz Iqbal | Database Administrator</title>
+    <meta name="description" content="Ariz Iqbal, Database Administrator working with PostgreSQL, MySQL, MongoDB and AWS. B.Tech in AI and Data Science." />
+    <meta name="theme-color" content="#07070d" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <!-- Loader -->
+    <div class="loader" id="loader">
+      <div class="loader__inner">
+        <div class="loader__logo">AI</div>
+        <div class="loader__bar"><span id="loaderBar"></span></div>
+        <div class="loader__count mono"><span id="loaderCount">0</span>%</div>
+      </div>
+    </div>
+
+    <!-- Cursor -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- Scroll progress -->
+    <div class="progress" id="progress"></div>
+
+    <!-- Background -->
+    <canvas id="network" aria-hidden="true"></canvas>
+    <div class="blob blob--1" aria-hidden="true"></div>
+    <div class="blob blob--2" aria-hidden="true"></div>
+    <div class="grain" aria-hidden="true"></div>
+
+    <!-- Nav -->
+    <header class="nav" id="nav">
+      <a href="#home" class="nav__logo" data-hover>Ariz<span>.</span></a>
+      <nav class="nav__links" id="navLinks">
+        <a href="#about" data-hover>About</a>
+        <a href="#skills" data-hover>Skills</a>
+        <a href="#experience" data-hover>Experience</a>
+        <a href="#projects" data-hover>Projects</a>
+        <a href="#education" data-hover>Education</a>
+        <a href="#contact" data-hover>Contact</a>
+      </nav>
+      <a href="./Ariz-Iqbal-Resume.docx" download class="btn btn--small magnetic nav__cta" data-hover>Resume</a>
+      <button class="nav__burger" id="burger" aria-label="Toggle menu"><span></span><span></span></button>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero" id="home">
+        <div class="hero__content">
+          <p class="hero__eyebrow mono"><span class="pulse"></span> Available for opportunities</p>
+          <h1 class="hero__title">
+            <span class="line"><span class="split">Ariz</span></span>
+            <span class="line"><span class="split gradient-text">Iqbal</span></span>
+          </h1>
+          <p class="hero__role mono">&gt; <span id="typed"></span><span class="caret">_</span></p>
+          <p class="hero__desc">
+            I keep production databases fast, replicated and recoverable on AWS.
+            PostgreSQL, MySQL, MariaDB and MongoDB, with a background in AI and Data Science.
+          </p>
+          <div class="hero__actions">
+            <a href="#projects" class="btn magnetic" data-hover><span>View my work</span></a>
+            <a href="#contact" class="btn btn--ghost magnetic" data-hover><span>Get in touch</span></a>
+          </div>
+        </div>
+
+        <div class="terminal tilt" id="terminal">
+          <div class="terminal__bar">
+            <i></i><i></i><i></i>
+            <span class="mono">ariz@prod-db-01: ~</span>
+          </div>
+          <pre class="terminal__body mono" id="terminalBody"></pre>
+        </div>
+
+        <a href="#about" class="scroll-hint" data-hover aria-label="Scroll down">
+          <span class="mono">scroll</span>
+          <span class="scroll-hint__line"></span>
+        </a>
+      </section>
+
+      <!-- Marquee -->
+      <div class="marquee" aria-hidden="true">
+        <div class="marquee__track">
+          <span>PostgreSQL</span><b>✦</b><span>MySQL</span><b>✦</b><span>MariaDB</span><b>✦</b><span>MongoDB</span><b>✦</b><span>AWS EC2</span><b>✦</b><span>PgPool-II</span><b>✦</b><span>Python</span><b>✦</b><span>RAG &amp; LLMs</span><b>✦</b><span>Power BI</span><b>✦</b>
+          <span>PostgreSQL</span><b>✦</b><span>MySQL</span><b>✦</b><span>MariaDB</span><b>✦</b><span>MongoDB</span><b>✦</b><span>AWS EC2</span><b>✦</b><span>PgPool-II</span><b>✦</b><span>Python</span><b>✦</b><span>RAG &amp; LLMs</span><b>✦</b><span>Power BI</span><b>✦</b>
+        </div>
+      </div>
+
+      <!-- About -->
+      <section class="section" id="about">
+        <div class="section__head">
+          <span class="section__num mono">01</span>
+          <h2 class="section__title" data-reveal>About me</h2>
+        </div>
+        <div class="about">
+          <div class="about__text">
+            <p class="lead" data-reveal>
+              Database Administrator with hands-on experience managing production
+              <em>MySQL/MariaDB</em>, <em>PostgreSQL</em> and <em>MongoDB</em> environments on AWS EC2.
+            </p>
+            <p data-reveal>
+              I work on PostgreSQL replication and high availability with PgPool-II, performance
+              troubleshooting, nightly deployment support and database backups. Before that, I spent
+              a Data Science internship working with SQL, Python, machine learning and Power BI, and
+              I hold a B.Tech in Artificial Intelligence and Data Science.
+            </p>
+            <p class="about__loc mono" data-reveal>📍 Noida, Uttar Pradesh, India</p>
+          </div>
+          <div class="stats">
+            <div class="stat tilt" data-reveal>
+              <span class="stat__num" data-count="4">0</span>
+              <span class="stat__label">Database engines in production</span>
+            </div>
+            <div class="stat tilt" data-reveal>
+              <span class="stat__num" data-count="3">0</span>
+              <span class="stat__label">AWS environments: Prod, UAT, Staging</span>
+            </div>
+            <div class="stat tilt" data-reveal>
+              <span class="stat__num" data-count="4" data-suffix="+">0</span>
+              <span class="stat__label">AI &amp; ML projects built</span>
+            </div>
+            <div class="stat tilt" data-reveal>
+              <span class="stat__num" data-count="5">0</span>
+              <span class="stat__label">Certifications earned</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section class="section" id="skills">
+        <div class="section__head">
+          <span class="section__num mono">02</span>
+          <h2 class="section__title" data-reveal>Technical skills</h2>
+        </div>
+        <div class="skills">
+          <article class="skill-card tilt glow" data-reveal>
+            <div class="skill-card__icon">🗄️</div>
+            <h3>Databases</h3>
+            <ul class="chips"><li>PostgreSQL</li><li>MySQL</li><li>MariaDB</li><li>MongoDB</li></ul>
+          </article>
+          <article class="skill-card tilt glow" data-reveal>
+            <div class="skill-card__icon">🛡️</div>
+            <h3>Database Administration</h3>
+            <ul class="chips">
+              <li>Primary-secondary replication</li><li>High availability</li><li>Load balancing</li>
+              <li>PgPool-II</li><li>Backup &amp; recovery</li><li>Performance tuning</li>
+              <li>Query optimization</li><li>Lag &amp; lock troubleshooting</li>
+            </ul>
+          </article>
+          <article class="skill-card tilt glow" data-reveal>
+            <div class="skill-card__icon">☁️</div>
+            <h3>Cloud &amp; Infrastructure</h3>
+            <ul class="chips"><li>AWS EC2</li><li>Production</li><li>UAT / Staging</li><li>Linux</li></ul>
+          </article>
+          <article class="skill-card tilt glow" data-reveal>
+            <div class="skill-card__icon">⌨️</div>
+            <h3>Programming &amp; Scripting</h3>
+            <ul class="chips"><li>SQL</li><li>Python</li><li>Shell scripting</li></ul>
+          </article>
+          <article class="skill-card tilt glow" data-reveal>
+            <div class="skill-card__icon">📊</div>
+            <h3>Data Analytics &amp; ML</h3>
+            <ul class="chips">
+              <li>EDA</li><li>Statistical analysis</li><li>Scikit-learn</li><li>Pandas</li>
+              <li>NumPy</li><li>Matplotlib</li><li>Seaborn</li><li>Power BI</li><li>Excel</li>
+            </ul>
+          </article>
+          <article class="skill-card tilt glow" data-reveal>
+            <div class="skill-card__icon">🧰</div>
+            <h3>Tools</h3>
+            <ul class="chips"><li>Git</li><li>Jupyter Notebook</li><li>API integration</li><li>Vector databases</li></ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- Experience -->
+      <section class="section" id="experience">
+        <div class="section__head">
+          <span class="section__num mono">03</span>
+          <h2 class="section__title" data-reveal>Experience</h2>
+        </div>
+        <div class="timeline" id="timeline">
+          <div class="timeline__line"><span id="timelineFill"></span></div>
+
+          <article class="job" data-reveal>
+            <div class="job__dot"></div>
+            <div class="job__card glow">
+              <div class="job__meta mono">April 2026 – Present</div>
+              <h3>Database Administrator Trainee</h3>
+              <p class="job__company">AppSquadz · Noida, Uttar Pradesh</p>
+              <ul>
+                <li>Manage and maintain production EC2-based database environments including MySQL/MariaDB, PostgreSQL and MongoDB clusters.</li>
+                <li>Implement PostgreSQL primary-secondary replication with PgPool-II for high availability, load balancing and connection pooling.</li>
+                <li>Monitor and troubleshoot database performance issues, replication lag, locks and application-to-database connectivity problems.</li>
+                <li>Support night deployments across production, UAT and staging AWS environments as part of a rotating shift roster.</li>
+                <li>Run table-level backups across PostgreSQL, MySQL and MongoDB before deployments to protect data and enable quick recovery.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="job" data-reveal>
+            <div class="job__dot"></div>
+            <div class="job__card glow">
+              <div class="job__meta mono">June 2025 – August 2025</div>
+              <h3>Data Science Intern</h3>
+              <p class="job__company">Croma Campus Pvt. Ltd. (with IIMT College of Engineering) · Noida</p>
+              <ul>
+                <li>Performed exploratory data analysis to identify trends, patterns and anomalies in structured datasets.</li>
+                <li>Carried out data preprocessing, feature engineering and statistical analysis to improve model performance.</li>
+                <li>Built and evaluated classification and prediction models using Scikit-learn.</li>
+                <li>Created dashboards and visualizations in Power BI and Matplotlib to communicate insights.</li>
+                <li>Wrote and optimized SQL queries for data extraction and transformation.</li>
+                <li>Followed version control, documentation and reproducible-workflow practices.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section class="section" id="projects">
+        <div class="section__head">
+          <span class="section__num mono">04</span>
+          <h2 class="section__title" data-reveal>Projects</h2>
+        </div>
+        <div class="projects">
+          <article class="project tilt glow" data-reveal>
+            <div class="project__top">
+              <span class="project__index mono">P/01</span>
+              <span class="project__arrow">↗</span>
+            </div>
+            <h3>IntelliDoc</h3>
+            <p class="project__sub">Agentic RAG System for Academic Assistance</p>
+            <p>Retrieval-Augmented Generation system that analyzes academic documents and answers user queries. Semantic search with vector embeddings improves retrieval accuracy, and LLMs generate context-aware responses.</p>
+            <ul class="tags mono"><li>RAG</li><li>LLMs</li><li>Vector embeddings</li><li>Semantic search</li></ul>
+          </article>
+          <article class="project tilt glow" data-reveal>
+            <div class="project__top">
+              <span class="project__index mono">P/02</span>
+              <span class="project__arrow">↗</span>
+            </div>
+            <h3>Smart Healthcare Assistant</h3>
+            <p class="project__sub">RAG and LLMs</p>
+            <p>Healthcare-focused assistant that combines structured data analysis with document-based retrieval, applying NLP and LLMs to generate data-driven answers.</p>
+            <ul class="tags mono"><li>NLP</li><li>LLMs</li><li>RAG</li><li>Healthcare data</li></ul>
+          </article>
+          <article class="project tilt glow" data-reveal>
+            <div class="project__top">
+              <span class="project__index mono">P/03</span>
+              <span class="project__arrow">↗</span>
+            </div>
+            <h3>Personal Finance Advisor</h3>
+            <p class="project__sub">AI RAG</p>
+            <p>AI-based financial advisory system that uses historical financial data and document retrieval to generate insights on budgeting, expenses and planning.</p>
+            <ul class="tags mono"><li>RAG</li><li>Financial data</li><li>Python</li></ul>
+          </article>
+          <article class="project tilt glow" data-reveal>
+            <div class="project__top">
+              <span class="project__index mono">P/04</span>
+              <span class="project__arrow">↗</span>
+            </div>
+            <h3>Heart Disease &amp; Breast Cancer</h3>
+            <p class="project__sub">Machine Learning Classification</p>
+            <p>EDA on healthcare datasets, then trained and evaluated classification models to predict heart disease risk and to identify malignant versus benign tumors.</p>
+            <ul class="tags mono"><li>Scikit-learn</li><li>EDA</li><li>Classification</li><li>Pandas</li></ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- Education & Certifications -->
+      <section class="section" id="education">
+        <div class="section__head">
+          <span class="section__num mono">05</span>
+          <h2 class="section__title" data-reveal>Education &amp; certifications</h2>
+        </div>
+        <div class="edu">
+          <div class="edu__col">
+            <article class="edu__item glow" data-reveal>
+              <span class="mono edu__year">2022 – 2026</span>
+              <h3>B.Tech, Artificial Intelligence and Data Science</h3>
+              <p>IIMT College of Engineering, Greater Noida</p>
+            </article>
+            <article class="edu__item glow" data-reveal>
+              <span class="mono edu__year">2022</span>
+              <h3>Senior School Certificate</h3>
+              <p>UP Board</p>
+            </article>
+            <article class="edu__item glow" data-reveal>
+              <span class="mono edu__year">2020</span>
+              <h3>Secondary School Certificate</h3>
+              <p>CBSE</p>
+            </article>
+          </div>
+          <div class="edu__col">
+            <ul class="certs">
+              <li data-reveal><span class="certs__badge">✓</span><div><strong>Data Science Internship</strong><span>Croma Campus and IIMT College of Engineering · 2025</span></div></li>
+              <li data-reveal><span class="certs__badge">✓</span><div><strong>Data Science Foundation</strong><span>Simplilearn · 2025</span></div></li>
+              <li data-reveal><span class="certs__badge">✓</span><div><strong>Data Analyst 101</strong><span>Microsoft and Simplilearn · 2025</span></div></li>
+              <li data-reveal><span class="certs__badge">✓</span><div><strong>Power BI for Beginners</strong><span>Microsoft and Simplilearn · 2025</span></div></li>
+              <li data-reveal><span class="certs__badge">✓</span><div><strong>AI Foundations: Machine Learning</strong><span>LinkedIn Learning · 2025</span></div></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="section contact" id="contact">
+        <span class="section__num mono">06</span>
+        <p class="contact__eyebrow mono" data-reveal>What's next?</p>
+        <h2 class="contact__title" data-reveal>Let's work <span class="gradient-text">together</span></h2>
+        <p class="contact__desc" data-reveal>
+          Looking for someone to keep your databases healthy, or to talk data and AI? My inbox is open.
+        </p>
+        <a href="mailto:ariziqbal118926@gmail.com" class="contact__mail magnetic" data-hover data-reveal>
+          ariziqbal118926@gmail.com
+        </a>
+        <div class="contact__links" data-reveal>
+          <a href="https://www.linkedin.com/in/ariziqbal-13663a32a" target="_blank" rel="noopener noreferrer" class="btn btn--ghost magnetic" data-hover><span>LinkedIn</span></a>
+          <a href="tel:+919911952553" class="btn btn--ghost magnetic" data-hover><span>+91 99119 52553</span></a>
+          <a href="./Ariz-Iqbal-Resume.docx" download class="btn magnetic" data-hover><span>Download resume</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer mono">
+      <span>© <span id="year"></span> Ariz Iqbal</span>
+      <a href="#home" data-hover>Back to top ↑</a>
+    </footer>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
